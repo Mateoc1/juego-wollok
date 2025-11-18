@@ -1,0 +1,10 @@
+import wollok.game.*
+import configuracion.*
+
+program juegoDelPirata {
+   
+    juego.configurar()
+    
+    
+    game.start()
+}
